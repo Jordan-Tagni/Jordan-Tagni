@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Jordan De Kenang Tagni👋
 
-<!--
-**Jordan-Tagni/Jordan-Tagni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mathematical Scientist | Mastercard Foundation Scholar**
 
-Here are some ideas to get you started:
+📍 Cameroon | 📚 AIMS Cameroon |🎓 UY1 |🎓 ENSPY
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research Focus
+- Bayesian Inference & Particle Filtering
+- Stochastic Processes & Mathematical Modeling
+- Numerical Analysis & PDEs
+- Mathematical Computing with Python/MATLAB
+
+## 📫 Connect
+- **Email:** jordan.tagni@aims-cameroon.org
+- **LinkedIn:** linkedin.com/in/jordan-de-kenang-tagni
+- **WhatsApp:** +237 699 081 494
+
+## 🛠️ Technical Skills
+- **Programming:** Python, MATLAB, C, LaTeX
+- **Mathematics:** Statistics, Probability, Numerical Methods
+- **Tools:** Git, Jupyter, NumPy, SciPy
+
+## 🎓 Education
+- **AIMS Cameroon:** M.Sc. Mathematical Sciences (2025-Present)
+- **ENSPY:** M.Sc. Mathematical Modeling (2023-2026)
+- **University of Yaoundé 1:** M.Sc. Mathematics (2018-2024)
+
+*Selected as 1 of 300 scholars from 6,000+ applicants*
